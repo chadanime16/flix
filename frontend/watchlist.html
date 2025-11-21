@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlixWave - My Watchlist</title>
+    <link rel="stylesheet" href="/css/common.css">
+    <link rel="stylesheet" href="/css/watchlist.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar"></nav>
+
+    <div class="watchlist-container">
+        <div class="watchlist-header">
+            <h1>My Watchlist</h1>
+            <p class="subtitle">Your saved movies and series</p>
+        </div>
+
+        <div class="watchlist-grid" id="watchlist-grid">
+            <div class="loading-spinner"></div>
+        </div>
+
+        <div class="empty-state" id="empty-state" style="display: none;">
+            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <h2>Your watchlist is empty</h2>
+            <p>Start adding movies and series to your watchlist</p>
+            <a href="/browse.html" class="btn btn-primary">Browse Content</a>
+        </div>
+    </div>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/watchlist.js"></script>
+</body>
+</html>

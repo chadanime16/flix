@@ -1,0 +1,249 @@
+.movie-detail-container {
+  padding-top: 65px;
+  min-height: 100vh;
+}
+
+.detail-hero {
+  position: relative;
+  height: 80vh;
+  min-height: 600px;
+  overflow: hidden;
+}
+
+.detail-hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+}
+
+.detail-hero-bg::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to top,
+    rgba(10, 25, 41, 1) 0%,
+    rgba(10, 25, 41, 0.85) 40%,
+    rgba(10, 25, 41, 0.5) 70%,
+    transparent 100%
+  );
+}
+
+.detail-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: flex;
+  align-items: flex-end;
+  height: 100%;
+  padding-bottom: 60px;
+}
+
+.detail-info {
+  max-width: 800px;
+}
+
+.detail-title {
+  font-size: 56px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.1;
+  text-shadow: 2px 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+.detail-meta {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.meta-badge {
+  padding: 8px 16px;
+  background: rgba(6, 182, 212, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(6, 182, 212, 0.3);
+  border-radius: 20px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #06b6d4;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.detail-genres {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.genre-badge {
+  padding: 8px 18px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.detail-description {
+  font-size: 18px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 32px;
+  max-width: 700px;
+  text-shadow: 1px 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.detail-actions {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  padding: 14px 32px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.detail-cast {
+  padding: 8px 0;
+}
+
+.cast-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 8px;
+}
+
+.cast-list {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.streaming-section {
+  padding: 60px 32px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.streaming-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.stream-btn {
+  padding: 16px 24px;
+  background: rgba(13, 27, 42, 0.6);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(6, 182, 212, 0.2);
+  border-radius: 12px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-align: center;
+  text-decoration: none;
+  display: block;
+}
+
+.stream-btn:hover {
+  background: rgba(6, 182, 212, 0.15);
+  border-color: rgba(6, 182, 212, 0.4);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(6, 182, 212, 0.2);
+}
+
+.download-section {
+  margin-top: 40px;
+}
+
+.download-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.download-btn {
+  padding: 14px 20px;
+  background: rgba(20, 184, 166, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(20, 184, 166, 0.3);
+  border-radius: 10px;
+  color: #14b8a6;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-align: center;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.download-btn:hover {
+  background: rgba(20, 184, 166, 0.25);
+  border-color: rgba(20, 184, 166, 0.5);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .detail-hero {
+    height: 70vh;
+    min-height: 500px;
+  }
+
+  .detail-content {
+    padding: 0 20px 40px;
+  }
+
+  .detail-title {
+    font-size: 36px;
+  }
+
+  .detail-description {
+    font-size: 16px;
+  }
+
+  .streaming-section {
+    padding: 40px 20px;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+
+  .streaming-options {
+    grid-template-columns: 1fr;
+  }
+
+  .download-links {
+    grid-template-columns: 1fr;
+  }
+}

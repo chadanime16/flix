@@ -1,0 +1,134 @@
+.search-container {
+  padding-top: 100px;
+  padding-bottom: 60px;
+  min-height: 100vh;
+}
+
+.search-header {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 32px 40px;
+}
+
+.search-header h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  background: linear-gradient(135deg, #06b6d4 0%, #14b8a6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.search-box {
+  position: relative;
+  max-width: 700px;
+}
+
+.search-box svg {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: rgba(255, 255, 255, 0.5);
+  pointer-events: none;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 18px 24px 18px 60px;
+  background: rgba(13, 27, 42, 0.6);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(6, 182, 212, 0.2);
+  border-radius: 50px;
+  color: white;
+  font-size: 17px;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.3s;
+}
+
+.search-box input:focus {
+  outline: none;
+  border-color: #06b6d4;
+  background: rgba(13, 27, 42, 0.8);
+  box-shadow: 0 4px 20px rgba(6, 182, 212, 0.2);
+}
+
+.search-box input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.search-results {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.search-placeholder {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.search-placeholder svg {
+  color: rgba(255, 255, 255, 0.2);
+  margin-bottom: 24px;
+}
+
+.search-placeholder h2 {
+  font-size: 28px;
+  margin-bottom: 12px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.search-placeholder p {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+  gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  .results-grid {
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .search-container {
+    padding-top: 80px;
+  }
+
+  .search-header {
+    padding: 0 20px 32px;
+  }
+
+  .search-header h1 {
+    font-size: 32px;
+  }
+
+  .search-box input {
+    padding: 16px 20px 16px 56px;
+    font-size: 16px;
+  }
+
+  .search-results {
+    padding: 0 20px;
+  }
+
+  .results-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .search-placeholder {
+    padding: 60px 20px;
+  }
+
+  .search-placeholder h2 {
+    font-size: 24px;
+  }
+}

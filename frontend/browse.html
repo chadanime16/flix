@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlixWave - Browse</title>
+    <link rel="stylesheet" href="/css/common.css">
+    <link rel="stylesheet" href="/css/browse.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar"></nav>
+
+    <div class="browse-container">
+        <div class="browse-header">
+            <h1>Browse Collection</h1>
+            <div class="category-filters" id="category-filters">
+                <button class="filter-btn active" data-category="all" data-testid="filter-all">All</button>
+                <button class="filter-btn" data-category="bollywood" data-testid="filter-bollywood">Bollywood</button>
+                <button class="filter-btn" data-category="series" data-testid="filter-series">Series</button>
+                <button class="filter-btn" data-category="anime" data-testid="filter-anime">Anime</button>
+            </div>
+        </div>
+
+        <div class="browse-grid" id="browse-grid">
+            <div class="loading-spinner"></div>
+        </div>
+    </div>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/browse.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlixWave - Authentication</title>
+    <link rel="stylesheet" href="/css/common.css">
+    <link rel="stylesheet" href="/css/auth.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+
+        <div class="auth-content fade-in">
+            <div class="auth-header">
+                <div class="logo-container">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="7" width="20" height="15" rx="2" ry="2"></rect>
+                        <polyline points="7 2 12 7 17 2"></polyline>
+                    </svg>
+                    <h1>FlixWave</h1>
+                </div>
+                <p class="tagline">Dive into unlimited entertainment</p>
+            </div>
+
+            <div class="auth-card glass-card">
+                <div class="auth-tabs">
+                    <button class="tab active" id="login-tab" data-testid="login-tab">Login</button>
+                    <button class="tab" id="signup-tab" data-testid="signup-tab">Sign Up</button>
+                </div>
+
+                <form id="auth-form" class="auth-form">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input id="email" type="email" class="input-field" placeholder="Enter your email" required data-testid="email-input">
+                    </div>
+
+                    <div class="form-group" id="username-group" style="display: none;">
+                        <label for="username">Username</label>
+                        <input id="username" type="text" class="input-field" placeholder="Choose a username" data-testid="username-input">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pin">PIN (4 digits)</label>
+                        <input id="pin" type="password" class="input-field" placeholder="Enter 4-digit PIN" maxlength="4" required data-testid="pin-input">
+                    </div>
+
+                    <div id="message" class="message" style="display: none;" data-testid="auth-message"></div>
+
+                    <button type="submit" class="btn btn-primary submit-btn" data-testid="submit-button">
+                        <span id="btn-text">Login</span>
+                    </button>
+                </form>
+            </div>
+
+            <div class="auth-footer">
+                <p>Experience cinema like never before</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/auth.js"></script>
+</body>
+</html>
